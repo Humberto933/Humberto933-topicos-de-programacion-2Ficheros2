@@ -1,0 +1,3 @@
+C:\Users\caseh\OneDrive\Escritorio\ISSC\ISSC5\5ProgramacionAvanzada\PPFicheros3\PPFicheros3\x64\Debug\PPFicheros3.vcxproj.AssemblyReference.cache
+C:\Users\caseh\OneDrive\Escritorio\ISSC\ISSC5\5ProgramacionAvanzada\PPFicheros3\PPFicheros3\x64\Debug\PPFicheros3.Form1.resources
+C:\Users\caseh\OneDrive\Escritorio\ISSC\ISSC5\5ProgramacionAvanzada\PPFicheros3\PPFicheros3\x64\Debug\PPFicheros3.vcxproj.GenerateResource.cache
